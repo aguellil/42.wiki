@@ -4,13 +4,12 @@
 ## Level 3
 ## Level 4
 ## Level 5
-**rpn_calc**
-* Subject
-* Method 1 (recursive)
-
-    Test
-    Test
-    Test
+#### rpn_calc
+###### Subject
+###### Method 1 (recursive)
+`-10 11 11 * + 20 %  1 - 11 + 2 *`
+`[-10 11 11 * +] [20 %  1 - 11 + 2] [*]`
+`[-10 11 11 * + 20 %  1 - 11 +] [2] [*]`
 #### print_memory
 ###### Subject
 #### rpn_calc
